@@ -9,14 +9,15 @@
 #include "Model.h"
 #include "window.h"
 #include "Shader.h"
-
+#include "Controller.h"
+#include "Camera.h"
 
 
 
 
 int main(void) {
-	int w = 800;
-	int h = 800;
+	int w = 1600;
+	int h = 900;
 	std::cout << "[*] Window Initialized\n";
 	Window win(w, h);
 	int game = win.run();	
